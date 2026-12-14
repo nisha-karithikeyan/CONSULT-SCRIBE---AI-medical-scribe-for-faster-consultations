@@ -1,5 +1,6 @@
 {
   "name": "consult-scribe-backend",
+  "description": "AI medical scribe for faster consultations — API server",
   "private": true,
   "type": "module",
   "version": "0.1.0",

@@ -1,5 +1,6 @@
 {
   "name": "consult-scribe",
+  "description": "AI medical scribe for faster consultations",
   "private": true,
   "version": "0.1.0",
   "scripts": {

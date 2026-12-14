@@ -1,5 +1,6 @@
 {
   "name": "consult-scribe-frontend",
+  "description": "AI medical scribe for faster consultations — web app",
   "private": true,
   "version": "0.1.0",
   "type": "module",
